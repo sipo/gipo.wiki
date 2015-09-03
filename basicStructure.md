@@ -53,9 +53,21 @@ GearHolderを実装するのに最も簡単な方法は、GearHolderImplを継�
 
 Nodeはそれぞれ親子関係を作ります。
 
-木構造は全ての状態を表現できませんが、人間の脳には優しい構造ですので、Gipoでは採用されています。
+木構造は全ての状態を表現できませんが、人間の脳には優しい構造です。
 
 ![](https://www.lucidchart.com/publicSegments/view/55e802c0-af74-4095-96cf-75b00a00d06b/image.png)
+
+addChildメソッドを使って子を登録します
+
+```haxe
+gear.addChild(child);
+```
+removeChildメソッドを使って子を削除します。
+
+```haxe
+gear.removeChild(child);
+```
+
 
 # トップレベルのNodeの起動方法
 
