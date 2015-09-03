@@ -1,4 +1,4 @@
-# 木構造
+# 基本構造
 
 GearというクラスがGipoの機能を提供します。
 
@@ -45,8 +45,20 @@ class GearHolderImpl implements GearHolder
 
 ```
 
-GearHolderを実装するのに最も簡単な方法は、GearHolderImplを継承することです。基本的にはこの方法を使用してください。
+GearHolderを実装するのに最も簡単な方法は、GearHolderImplを継承することです。基本的にはそうしてください。
 
 多重継承の問題などがあり、どうしてもGearHolderImplを継承できない場合には、似たコードを記述しGearHolderを実装することで代用が可能です。
 
-// wip
+# 木構造
+
+Nodeはそれぞれ親子関係を作ります。
+
+木構造は全ての状態を表現できませんが、人間の脳には優しい構造ですので、Gipoでは採用されています。
+
+![](https://www.lucidchart.com/publicSegments/view/55e802c0-af74-4095-96cf-75b00a00d06b/image.png)
+
+# トップレベルのNodeの起動方法
+
+
+
+基本的に子は親に追加された直後に自動的に起動しますが、
