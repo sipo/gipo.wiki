@@ -2,8 +2,8 @@
 
 ## 提供する機能と制約
 
-## [木構造](tree)
-* Gipoの構造の元となり、以降の機能を提供する
+## [基本構造](basicStructure)
+* Gipo木構造となり、以降の機能を提供する
 * Gear、GearHolder、Node
 
 ## 消去処理（Dispose）
