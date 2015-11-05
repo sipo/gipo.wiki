@@ -2,7 +2,7 @@
 
 ## 提供する機能と制約
 
-## [基本構造](basicStructure)
+## [基本構造](基本構造)
 * Gipo木構造となり、以降の機能を提供する
 * Gear、GearHolder、Node
 
