@@ -11,9 +11,10 @@
 * 初期化処理と消去処理を並列することで、消去忘れによるメモリーリークを防止する
 * Dispose、disposeTask
 
-## [[基本フロー]]
+## [[イベントの登録]]
+* Gearの基本的なイベントを使用する
 * Handler
-* addChild
+* GearDispatcher
 
 ## [[DiffuseとAbsorb]]
 * DIコンテナに相当する
