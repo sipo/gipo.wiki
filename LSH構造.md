@@ -46,6 +46,14 @@ Haxeはインターフェースでも細かいアクセス定義が出来るた�
 
 [使用例](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/scene/mock1/Mock1.hx#L25-L29)
 
+## SectionからLogicへの入力
+
+LogicへはHookを通してEnumでinputを通知します。
+
+inputには2種類あり、すぐにデータが用意できるものをinstant、Section側で何らかの準備が整う必要があるもの（例えば表示画像のロードなど）をReadyと呼びます。
+
+これらの詳細は[[再現性]]を参照してください。
+
 # Hook
 
 MVCのControllerにあたります。
