@@ -44,8 +44,21 @@ var view:ViewForLogic = gear.absorb(ViewForLogic);
 
 # 取得できる範囲
 
+absorbは、diffuseを行ったNodeを含む、それ以下のツリーでのみ可能になります。範囲外からは取得することができません。
+
 ![](https://www.lucidchart.com/publicSegments/view/c99d511c-89cd-43fa-acac-86c9ca5fd23a/image.png)
 
 # Enumによる登録
 
-型をキーに
+同じ型を複数diffuseする可能性がある場合は、EnumをキーとしてDiffuseすることができます。
+
+[使用例](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/pilotView/PilotView.hx#L59)
+```haxe
+tool.diffuseWithKey(gameLayer, PilotViewDiffuseKey.GameLayer);
+```
+
+[使用例](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/pilotView/PilotViewScene.hx#L18-L19)
+```haxe
+@:absorbWithKey(PilotViewDiffuseKey.GameLayer)
+private var layer:Sprite;
+```
