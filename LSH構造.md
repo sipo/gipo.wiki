@@ -22,7 +22,7 @@ MVCのModelにあたります。
 
 MVCのViewにあたります。
 
-MVCでは表示のみを担当しますが、LSHではLogicが担当しないもの全てを担当します。図ではSectionという名称で１つだけですが、実際にはViewやService、AssetManager、RandomManagerといった、各機能に合わせた名称で存在し、それら全てを合わせてSectionと呼びます。どれもLogicとの関係性は同じになり、並行で存在します。
+MVCでは表示のみを担当しますが、LSHではLogicが担当しないもの全てを担当します。このページの最初の図ではSectionという名称で１つだけですが、実際にはViewやService、AssetManager、RandomManagerといった、各機能に合わせた名称で存在し、それら全てを合わせてSectionと呼びます。どれもLogicとの関係性は同じになり、並行で存在します。
 
 ![](https://www.lucidchart.com/publicSegments/view/c20a88d8-f710-4eaa-8346-3d6d8d8ff475/image.png)
 
