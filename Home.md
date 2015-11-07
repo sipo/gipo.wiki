@@ -25,6 +25,11 @@
 * MVCに相当する
 * Logic、Section、Hook
 
+## [[Sectionの具体的な実装]]
+* Viewの実装
+* draw、update、inputUpdate
+* InputPhase
+
 ## [[再現性]]
 * プログラムの流れを再現し、バランス調節やバグの調査に役立てる
 * Reproduce
