@@ -1,4 +1,4 @@
-MVCパターンの派生として、GipoではLSHパターンという手法を用意しています。
+MVCパターンの派生として、GipoではLSHという手法を用意しています。
 
 ![](https://www.lucidchart.com/publicSegments/view/4b420439-490b-4367-af30-6495b2df6342/image.png)
 
