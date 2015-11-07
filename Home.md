@@ -27,7 +27,7 @@
 
 ## [[具体的な実装]]
 * Viewの実装
-* Logicからの呼び出し
+* Topからの呼び出し
 * draw、update、inputUpdate
 * InputPhase
 
