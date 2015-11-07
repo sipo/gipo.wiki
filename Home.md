@@ -27,15 +27,15 @@
 * MVCに相当する
 * Logic、Section、Hook
 
+## [[再現性]]
+* プログラムの流れを再現し、バランス調節やバグの調査に役立てる
+* Reproduce
+
 ## [[具体的な実装]]
 * Viewの実装
 * Topからの呼び出し
 * draw、update、inputUpdate
 * InputPhase
-
-## [[再現性]]
-* プログラムの流れを再現し、バランス調節やバグの調査に役立てる
-* Reproduce
 
 ## [[処理順序の詳細]]
 * 各イベントと、diposeTask、Absorbの処理タイミング
