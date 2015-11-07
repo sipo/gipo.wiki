@@ -1,6 +1,6 @@
 MVCパターンの派生として、GipoではLSHパターンという手法を用意しています。
 
-![](https://www.lucidchart.com/publicSegments/view/6ca0ecf6-06b0-475a-97a3-1d6bbeb2d724/image.png)
+![](https://www.lucidchart.com/publicSegments/view/4b420439-490b-4367-af30-6495b2df6342/image.png)
 
 [gipo/template](https://github.com/sipo/gipo/tree/develop/template)以下で具体的な実装方法を参照できます。
 
