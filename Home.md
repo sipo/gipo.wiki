@@ -26,6 +26,7 @@
 ## [[再現性]]
 * プログラムの流れを再現し、バランス調節やバグの調査に役立てる
 * Reproduce
+* InputPhase
 
 ## [[State]]
 * Nodeを維持したままStateパターンを使用する
@@ -34,7 +35,6 @@
 * Viewの実装
 * Topからの呼び出し
 * draw、update、inputUpdate
-* InputPhase
 
 ## [[処理順序の詳細]]
 * 各イベントと、diposeTask、Absorbの処理タイミング
