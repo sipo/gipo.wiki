@@ -12,3 +12,8 @@ GearHolderと同じく、定義はインターフェースですが、最小の�
 
 - [StateSwitcherGearHolderImpl.hx](https://github.com/sipo/gipo/blob/develop/gipo/src/jp/sipo/gipo/core/state/StateSwitcherGearHolderImpl.hx)
 - [StateGearHolderImpl.hx](https://github.com/sipo/gipo/blob/develop/gipo/src/jp/sipo/gipo/core/state/StateGearHolderImpl.hx)
+
+# 使用例
+
+- [PilotView.hx](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/pilotView/PilotView.hx)
+-[Logic.hx](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/context/Logic.hx)
