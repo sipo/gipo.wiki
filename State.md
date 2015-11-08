@@ -16,4 +16,4 @@ GearHolderと同じく、定義はインターフェースですが、最小の�
 # 使用例
 
 - [PilotView.hx](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/pilotView/PilotView.hx)
--[Logic.hx](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/context/Logic.hx)
+- [Logic.hx](https://github.com/sipo/gipo/blob/develop/template/src/jp/sipo/gipo_framework_example/context/Logic.hx)
