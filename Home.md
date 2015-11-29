@@ -34,6 +34,7 @@
 ## [[具体的な実装]]
 * Viewの実装
 * Topからの呼び出し
+* inputPhase
 * draw、update、inputUpdate
 
 ## [[処理順序の詳細]]
